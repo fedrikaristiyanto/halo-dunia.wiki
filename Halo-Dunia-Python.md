@@ -7,3 +7,5 @@ python2
 ```python
 print "Halo Dunia!"
 ```
+
+untuk python3 :↓:
