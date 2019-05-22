@@ -1,1 +1,1 @@
-Welcome to the halo-dunia wiki!
+selamat datang di halo-dunia wiki!
