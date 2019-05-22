@@ -5,5 +5,5 @@ script untuk menampilkan halo dunia dengan python
 python2
 
 ```python
-insert code here
+print "Halo Dunia!"
 ```
