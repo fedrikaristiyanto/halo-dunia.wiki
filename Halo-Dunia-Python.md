@@ -8,4 +8,8 @@ python2
 print "Halo Dunia!"
 ```
 
-untuk python3 :↓:
+untuk python3 ↓
+
+```python
+print("Halo Dunia!")
+```
