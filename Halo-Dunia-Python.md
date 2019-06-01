@@ -1,6 +1,8 @@
-Halo Dunia Python
+## Halo Dunia Python
 
-script untuk menampilkan halo dunia dengan python
+Script untuk menampilkan halo dunia dengan python
+
+***
 
 python2
 
