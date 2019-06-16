@@ -1,5 +1,6 @@
 mari kita buat halodunia.py
 
-```python
+output
+```
 Halo Dunia!
 ```
