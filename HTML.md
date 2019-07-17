@@ -1,1 +1,1 @@
-**HTML** adalah sebuah bahasa pemrograman yang digunakan untuk membuat sebuah halaman web.
+**HTML** adalah sebuah bahasa markah yang digunakan untuk membuat sebuah halaman web.
