@@ -1,1 +1,1 @@
-C adalah sebuah bahasa pemrograman
+**C** adalah sebuah bahasa pemrograman dibuat oleh **Dennis Ritchie**
