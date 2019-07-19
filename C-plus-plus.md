@@ -1,1 +1,1 @@
-C++ adalah sebuah bahasa pemrograman
+C++ adalah sebuah bahasa pemrograman yang dibuat oleh Bjarne Stroustrup
