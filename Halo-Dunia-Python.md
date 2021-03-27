@@ -6,7 +6,7 @@ halodunia.py
 
 buka terminal
 
-kemudian jalan file yang telah dibuat tadi dengan mengetik `python3 halodunia.py`
+kemudian jalankan file yang telah dibuat tadi dengan mengetik `python3 halodunia.py`
 
 output
 
